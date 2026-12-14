@@ -1,0 +1,242 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f1e5;
+    color: #354b36;
+    font-family: Georgia, serif;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+    scroll-margin-top: 100px;
+}
+
+h2 {
+    color: #355b3e;
+    margin-bottom: 25px;
+}
+
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 6%;
+    background: #fffaf0;
+}
+
+.logo img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #354b36;
+    padding: 10px;
+}
+
+.navbar a:hover {
+    color: #b36a43;
+    border-bottom: 2px solid #b36a43;
+}
+
+
+/* HERO */
+.hero {
+    height: 550px;
+    background-image: url("../images/arthiva-hero.png");
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* ABOUT */
+.about {
+    background: #fffaf0;
+    line-height: 1.8;
+}
+
+.about h3 {
+    color: #a45e3d;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 15px auto;
+}
+
+
+/* CATEGORIES */
+.categories {
+    background: #eee2ce;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.category {
+    text-decoration: none;
+    color: #354b36;
+}
+
+.category img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #b58b48;
+}
+
+.category h3 {
+    margin-top: 15px;
+}
+
+
+/* PRODUCTS */
+.products {
+    background: #fffaf0;
+}
+
+.alternate {
+    background: #eee2ce;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.product {
+    background: white;
+    width: 280px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    margin: 15px 0;
+}
+
+.product p {
+    margin: 10px 0;
+}
+
+.product h4 {
+    color: #a45e3d;
+    margin: 15px;
+}
+
+button {
+    background: #355b3e;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+}
+
+
+/* HOW IT WORKS */
+.how {
+    background: #e9dfca;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.steps div {
+    background: #fffaf0;
+    padding: 25px;
+    width: 200px;
+    border-radius: 8px;
+}
+
+
+/* CONTACT */
+.contact {
+    background: #fffaf0;
+}
+
+.contact a {
+    display: inline-block;
+    background: #355b3e;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 15px 5px;
+    border-radius: 5px;
+}
+
+
+/* FOOTER */
+.footer {
+    background: #263d2d;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+.footer h2 {
+    color: #e0bd7b;
+}
+
+
+/* MOBILE VIEW */
+@media (max-width: 650px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        height: 350px;
+    }
+}
